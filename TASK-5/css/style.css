@@ -1,0 +1,899 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body
+{
+    height: 700px;
+    background-color:rgb(248, 214, 255);
+}
+
+.headr
+{
+    width: 100%;
+    height: 80px;
+    background-color: rgb(55, 7, 75);
+    overflow: auto;
+    position: fixed;
+    left: 0;
+    top:0;
+    z-index: 20;
+    
+}
+.img-logo
+{
+    height: 80px;
+    margin-left: 130px;
+    float: left;
+}
+.title
+{
+    color: #e6dfdf;
+    margin-left:10px;
+    float: left;
+    margin-top: 45px;
+    font-size: small;
+    font-family:"Outfit", sans-serif;
+}
+
+.list 
+{
+    list-style: none;
+    float: left ;
+    margin-left: 200px;
+    margin-top: 30px;
+ }
+ .list li
+ {
+    display: inline-block;
+   color: #e6dfdf;
+   margin-right: 25px;
+font-family:"Audiowide", cursive;
+
+
+ }
+ .list li :hover
+ {
+    color: rgb(111, 153, 222);
+    
+ }
+
+ .list-2
+ {
+     list-style: none;
+    float: right ;
+    margin-right:50px;
+    margin-top: 30px;
+ }
+ .list-2 li
+ {
+     display: inline-block;
+   color: #e6dfdf;
+   font-family:"Audiowide", cursive;
+   margin-right: 10px;
+ }
+ .list-2 li :hover
+ {
+    color: rgb(111, 153, 222);
+ }
+
+
+.list li a, .list-2 li a{
+    display: inline-block;
+    color: #fff;
+    text-decoration: none;
+    transition: all .3s ease;
+}
+
+.list li a:hover,.list-2 li a:hover{
+    transform: translateY(-5px) scale(1.15);
+    color: #6f99de;
+}
+ .home
+ {
+    background-color:rgb(248, 214, 255);
+    height: 100vh;
+    width: 100%;
+         overflow: auto;
+        position: relative;  
+ }
+
+.home-div1
+{
+    background-image: url(../image/P\ guy.jpeg);
+    width: 420px;
+    height: 600px;
+     background-size: cover;
+    background-position:left;
+    margin-top: 100px;
+    margin-left:30px;
+    position: absolute;
+    float: left ; 
+    transition: 0.4s ease;
+}
+.home-div2
+{
+    background-image: url(../image/Valorant\ Omen\ Cyberpunk\ 4K\ Wallpaper\ _\ Shadow\ Agent\ Lockscreen\ Mobile\ &\ PC.jpeg);
+    width: 420px;
+    height: 600px;
+    background-size: cover;
+    background-position:center;
+    margin-top: 100px;
+    margin-left:480px;
+    position: absolute;
+    float: left ; 
+    transition: 0.4s ease;
+}
+.home-div3
+{
+    background-image: url(../image/fort.jpeg);
+    width: 560px;
+    height: 300px;
+    background-size: cover;
+    background-position:center;
+    margin-top: 100px;
+    margin-left:930px;
+    position: absolute;
+    float: left ; 
+    transition: 0.4s ease;
+}
+.home-div4
+{
+    background-image: url(../image/download\ \(3\).jpeg);
+    width: 560px;
+    height: 277px;
+    background-size: cover;
+    background-position:center ;
+    margin-top: 420px;
+    margin-left:930px;
+    position: absolute;
+    float: left ; 
+    transition: 0.4s ease;
+}
+.home-div1:hover{
+    transform: scale(1.05);
+    z-index: 10;
+}
+
+.home-div2:hover{
+    transform: scale(1.05);
+    z-index: 10;
+}
+
+.home-div3:hover{
+    transform: scale(1.05);
+    z-index: 10;
+}
+
+.home-div4:hover{
+    transform: scale(1.05);
+    z-index: 10;
+}
+
+
+.overlay1
+{
+     width: 100%;
+    height: 100%;
+    position:absolute;
+    background:rgba(0,0,0,.6);
+    opacity:0;     
+    z-index: 1;  
+    transition: 0.5s;    
+}
+
+.home-div1:hover .overlay1
+{
+    opacity:1;              
+}
+
+.overlay2
+{
+     width: 100%;
+    height: 100%;
+    position:absolute;
+    background:rgba(0,0,0,.6);
+    opacity:0;     
+    z-index: 1;  
+     transition: 0.5s;      
+}
+.home-div2:hover .overlay2
+{
+    opacity:1;              
+}
+
+.overlay3{
+     width: 100%;
+    height: 100%;
+    position:absolute;
+    background:rgba(0,0,0,.6);
+    opacity:0;     
+    z-index: 1;
+     transition: 0.5s;        
+
+}
+.home-div3:hover .overlay3{
+    opacity:1;
+}
+
+.overlay4{
+     width: 100%;
+    height: 100%;
+    position:absolute;
+    background:rgba(0,0,0,.6);
+    opacity:0;     
+    z-index: 1; 
+     transition: 0.5s;       
+
+}
+.home-div4:hover .overlay4{
+    opacity:1;
+}
+
+
+
+.title-pubg
+{
+    color: white;
+    font-weight: bold;
+    margin-top: 370px;
+   margin-left: 20px;
+
+   letter-spacing: 5px;
+   position:relative ;
+   z-index: 2;
+    transition: 0.5s ease;
+}
+.pra-pubg
+{
+    color: rgb(255, 255, 255);
+    font-weight: bold;
+    margin-left: 20;
+    margin-top: 15px;
+     width: 300px;
+     position: relative;
+     z-index: 2;
+}
+.title-pubg:hover
+{
+  font-size: 40px;
+}
+.btn-1
+{
+    margin-left: 30px;
+    margin-top: 60px;
+    width: 115px;
+    background:#deb512;
+    color:#000;
+    border:none;
+    padding:5px;
+    border-radius:12px;
+    font-size:18px;
+    cursor:pointer;
+    position: relative;
+    z-index: 2;
+    opacity: 0.8;
+     font-family:Georgia, 'Times New Roman', Times, serif;
+     font-size: large;
+       transition: 0.3s;
+
+}
+.btn-1:hover
+{
+    width: 150px;
+    height: 35px;
+    opacity: 1;
+    
+
+}
+
+
+.title-valo
+{
+    color: white;
+    font-weight: bold;
+    margin-top: 370px;
+    text-align: center;
+    font-size: 40px;
+    letter-spacing: 8px;
+    text-transform: uppercase;
+    position: relative;
+     z-index: 2;
+    transition: 0.5s ease;
+
+}
+.pra-valo
+{
+    color: rgb(202, 111, 255);
+    font-weight: bold;
+    margin-left: 20;
+    margin-top: 15px;
+     width: 300px;
+      position: relative;
+       z-index: 2;
+}
+.title-valo:hover
+{
+  font-size: 50px;
+}
+.btn-2
+{
+    margin-left: 30px;
+    margin-top: 55px;
+    width: 115px;
+    background:#deb512;
+    color:#000;
+    border:none;
+    padding:5px;
+    border-radius:12px;
+    font-size:18px;
+    cursor:pointer;
+     position: relative;
+     z-index: 2;
+     opacity: 0.8;
+     font-family:Georgia, 'Times New Roman', Times, serif;
+     font-size: large;
+       transition: 0.3s;
+}
+.btn-2:hover
+{
+    width: 150px;
+    height: 35px;
+  opacity: 1;
+}
+.title-fort{
+    color: white;
+    font-weight: bold;
+     margin-top: 120px;
+     margin-left: 10px;
+    font-size: 35px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    position: relative;
+     z-index: 2;
+     transition: 0.5s ease;
+}
+.pra-fort{
+    color: rgb(255, 255, 255);
+    font-weight: bold;
+    margin-left: 20;
+    margin-top: 15px;
+     width: 300px;
+      position: relative;
+       z-index: 2;
+}
+.title-fort:hover{
+    font-size: 40px;
+}
+.btn-3{
+    margin-left: 30px;
+    margin-top: 45px;
+    width: 100px;
+    background:#deb512;
+    color:#000;
+    border:none;
+    padding:5px;
+    border-radius:12px;
+    font-size:15px;
+    cursor:pointer;
+     position: relative;
+     z-index: 2;
+     opacity: 0.8;
+     font-family:Georgia, 'Times New Roman', Times, serif;
+     font-size: large;
+       transition: 0.3s;
+      
+}
+.btn-3:hover
+{
+    width: 120px;
+    height: 32px;
+    opacity: 1;
+
+}
+
+
+.title-spa{
+    color: white;
+    font-weight: bold;
+     margin-top: 90px;
+     margin-left: 10px;
+    font-size: 35px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    position: relative;
+     z-index: 2;
+     transition: 0.5s ease;
+}
+.pra-spa{
+    color: rgb(253, 148, 247);
+    font-weight: bold;
+    margin-left: 20;
+    margin-top: 15px;
+     width: 300px;
+      position: relative;
+       z-index: 2;
+}
+.title-spa:hover{
+    font-size: 40px;
+}
+.btn-4{
+    margin-left: 30px;
+    margin-top: 55px;
+    width: 100px;
+    background-color:#deb512b5;
+   border:none;
+    padding:5px;
+    border-radius:12px;
+    font-size:15px;
+    cursor:pointer;
+     position: relative;
+     z-index: 2;
+     font-family:Georgia, 'Times New Roman', Times, serif;
+     font-size: large;
+       transition: 0.3s;
+       
+     
+}
+
+
+
+.btn-4:hover
+{
+    width: 120px;
+    height: 32px;
+    background:#deb512;
+
+}
+/* /////////////////////////////section2///// */
+
+.line{
+
+    width: 92.3%;
+margin: auto;
+height: 5px;
+background-color:  rgb(55, 7, 75);
+border: 2px solid;
+border-color:rgb(248, 214, 255);
+position: relative;
+
+}
+.line:hover{
+    background-color:rgb(248, 214, 255) ;
+    border-color:  rgb(55, 7, 75);
+}
+
+.word{
+     color: white;
+    font-size:20px;
+    font-weight: bold;
+    text-align: center;
+    padding-top: 20px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    letter-spacing: 1px;
+
+}
+.rectangl{
+  
+
+   width: 180px;
+height: 70px;
+background-color:  rgb(55, 7, 75);
+
+top: 50%;
+    left: 47.5%;
+    transform: translate( -50%  , -50% );
+border: 5px solid;
+border-color: rgb(248, 214, 255);
+position: absolute;
+
+
+}
+
+.line:hover  .rectangl{
+background-color: rgb(248, 214, 255);
+border-color:  rgb(55, 7, 75)
+
+}
+.line:hover .word{
+color: rgb(55, 7, 75);
+}
+ .home2{
+    margin-top: 50px;
+    background-color:rgb(248, 214, 255) ;
+    height: 90%;
+    width: 100%;
+
+         overflow: auto;
+        position: relative; 
+ }
+.forza{
+    background-image:url(../image/forza.jpeg);
+    width:420px ;
+    height:500px ;
+    background-size: cover;
+    margin-top: 30px;
+    margin-left:40px;
+    position: absolute;
+    float: left ;
+  border: 1px solid;
+    border-color:#FAFAFF ;
+    border-radius: 25px;
+     transition: 0.4s ease;
+   
+}
+
+.forza:hover{
+    transform: scale(1.08);
+    z-index: 10;
+}
+.f1:hover{
+    transform: scale(1.08);
+    z-index: 10;
+}
+.trafic:hover{
+    transform: scale(1.08);
+    z-index: 10;
+}
+
+  .overlay5{
+    width: 100%;
+    height: 100%;
+    position:absolute;
+    background:rgba(0,0,0,.4);
+    opacity:0;     
+    z-index: 1; 
+    transition: 0.5s;
+  } 
+
+  .forza:hover .overlay5
+{
+     border: 1px solid;
+     border-radius: 25px;
+    opacity:1;              
+}
+
+.trafic{
+     background-image:url(../image/traffc.jpeg);
+    width:420px ;
+    height:500px ;
+    background-size: cover;
+    margin-top: 30px;
+    margin-left:560px;
+    position: absolute;
+    float: left ;
+     border: 1px solid;
+    border-color:#FAFAFF ;
+    border-radius: 25px;
+     transition: 0.4s ease;
+}
+
+ .overlay6{
+    width: 100%;
+    height: 100%;
+    position:absolute;
+    background:rgba(0,0,0,.4);
+    opacity:0;     
+    z-index: 1; 
+    transition: 0.5s;
+  } 
+
+  .trafic:hover .overlay6
+{
+     border: 1px solid;
+     border-radius: 25px;
+    opacity:1;              
+}
+.f1{
+     background-image:url(../image/f1\ 25.jpeg);
+    width:420px ;
+    height:500px ;
+    background-size: cover;
+    margin-top: 30px;
+    margin-left:1070px;
+    position: absolute;
+    float: left ;
+    border: 1px solid;
+    border-color:#FAFAFF ;
+    border-radius: 25px;
+     transition: 0.4s ease;
+}
+
+.overlay7{
+    width: 100%;
+    height: 100%;
+    position:absolute;
+    background:rgba(0,0,0,.4);
+    opacity:0;     
+    z-index: 1; 
+    transition: 0.5s;
+  } 
+
+  .f1:hover .overlay7
+{
+     border: 1px solid;
+     border-radius: 25px;
+    opacity:1; 
+}
+.ex1{
+    width: 70px;
+    height: 55px;
+    background-color: #deb512c7;
+    border:  #deb512db solid 1px;
+    border-radius: 20px;
+    text-align: center;
+    font-weight: bold;
+    font-size: large;
+    padding: 15px;
+    padding-left: 13px;
+    margin-left: -30px;
+    margin-top: 50px;
+    position: absolute;
+    z-index: 5;
+      transition: 0.3s;
+}
+.ex1:hover{
+    background-color: #deb512;
+    border:  #deb512 solid 1px;
+}
+
+.ex2{
+    width: 70px;
+    height: 55px;
+    background-color: #deb512cc;
+    border:  #deb512d2 solid 1px;
+    border-radius: 20px;
+    text-align: center;
+    font-weight: bold;
+    font-size: large;
+    padding: 15px;
+    padding-left: 13px;
+    margin-left: -30px;
+    margin-top: 50px;
+     position: absolute;
+    z-index: 5;
+      transition: 0.3s;
+}
+.ex2:hover{
+    background-color: #deb512;
+    border:  #deb512 solid 1px;
+}
+
+.ex3{
+    width: 70px;
+    height: 55px;
+    background-color: #deb512c4;
+    border:  #deb5129e solid 1px;
+    border-radius: 20px;
+    text-align: center;
+    font-weight: bold;
+    font-size: large;
+    padding: 15px;
+    padding-left: 13px;
+    margin-left: -30px;
+    margin-top: 50px;
+     position: absolute;
+    z-index: 5;
+      transition: 0.3s;
+}
+.ex3:hover{
+    background-color: #deb512;
+    border:  #deb512 solid 1px;
+}
+
+
+.title-for{
+    color: white;
+    font-weight: bold;
+     margin-top: 300px;
+     text-align: center;
+    font-size: 30px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    position: relative;
+     z-index: 2;
+     transition: 0.5s ease;
+
+}
+.pra-for{
+    color: rgb(255, 199, 252);
+    font-weight: bold;
+    margin-left: 45px;
+    margin-top: 15px;
+     width: 300px;
+      position: relative;
+       z-index: 2;
+}
+.title-for:hover{
+    font-size: 35px;
+}
+
+
+
+.title-tra{
+    color: white;
+    font-weight: bold;
+     margin-top: 350px;
+     text-align: center;
+    font-size: 30px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    position: relative;
+     z-index: 2;
+     transition: 0.5s ease;
+
+}
+.pra-tra{
+    color: rgb(255, 199, 252);
+    font-weight: bold;
+    margin-left: 45px;
+    margin-top: 15px;
+     width: 300px;
+      position: relative;
+       z-index: 2;
+}
+.title-tra:hover{
+    font-size: 35px;
+}
+
+.title-f1{
+    color: white;
+    font-weight: bold;
+     margin-top: 310px;
+     text-align: center;
+    font-size: 30px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    position: relative;
+     z-index: 2;
+     transition: 0.5s ease;
+
+}
+.pra-f1{
+    color: rgb(255, 199, 252);
+    font-weight: bold;
+    margin-left: 45px;
+    margin-top: 15px;
+     width: 300px;
+      position: relative;
+       z-index: 2;
+}
+.title-f1:hover{
+    font-size: 35px;
+}
+.btn-5{
+      margin-left: 150px;
+    margin-top: 55px;
+    width: 100px;
+    background-color:#deb512a2;
+   border:none;
+    padding:3px;
+    border-radius:8px;
+    font-size:15px;
+    cursor:pointer;
+     position: relative;
+     z-index: 2;
+     font-family:Georgia, 'Times New Roman', Times, serif;
+     font-size: large;
+     visibility: hidden;
+       transition: 0.3s;
+     
+}
+.btn-5:hover
+{
+    width: 120px;
+    height: 25px;
+    background:#deb512;
+
+}
+.forza:hover .btn-5{
+    visibility: visible;
+
+}
+
+.btn-6{
+      margin-left: 150px;
+    margin-top: 15px;
+    width: 100px;
+    background-color:#deb512a2;
+   border:none;
+    padding:3px;
+    border-radius:8px;
+    font-size:15px;
+    cursor:pointer;
+     position: relative;
+     z-index: 2;
+     font-family:Georgia, 'Times New Roman', Times, serif;
+     font-size: large;
+     visibility: hidden;
+  transition: 0.3s;
+     
+}
+.btn-6:hover
+{
+    width: 120px;
+    height: 25px;
+    background:#deb512;
+
+}
+.trafic:hover .btn-6{
+    visibility: visible;
+
+}
+
+.btn-7{
+      margin-left: 150px;
+    margin-top: 45px;
+    width: 100px;
+    background-color:#deb512a2;
+   border:none;
+    padding:3px;
+    border-radius:8px;
+    font-size:15px;
+    cursor:pointer;
+     position: relative;
+     z-index: 2;
+     font-family:Georgia, 'Times New Roman', Times, serif;
+     font-size: large;
+     visibility: hidden;
+       transition: 0.3s;
+
+     
+}
+.btn-7:hover
+{
+    width: 120px;
+    height: 25px;
+    background:#deb512;
+
+}
+.f1:hover .btn-7{
+    visibility: visible;
+
+}
+.icon{
+    /* margin-top: 580px;
+     text-align: center;
+     margin-left: 40%;
+    float: left; */
+      width: 100%;
+    margin-top: 550px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 100px;
+}
+.icon i{
+    width: 60px;
+    height: 60px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    font-size: 25px;
+    color: #7b2cbf;
+
+    background: #fff;
+    border: 2px solid #7b2cbf;
+    border-radius: 50%;
+
+    box-shadow: 0 6px 15px rgba(123,44,191,.3);
+
+    cursor: pointer;
+    transition: .4s;
+}
+
+.icon i:hover{
+    background: linear-gradient(45deg,#7b2cbf,#ff00cc);
+    color: #fff;
+    transform: translateY(-10px) scale(1.15) rotate(8deg);
+    box-shadow: 0 12px 25px rgba(255,0,204,.5);
+}
+.icon i:hover{
+    background: #7b2cbf;
+    color: white;
+    transform: translateY(-8px);
+}
